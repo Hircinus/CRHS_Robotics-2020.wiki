@@ -1,5 +1,5 @@
 # Welcome to the CRHS Robotics 2020 wiki!
- - [Learn more about CRHS](crhs.rsb.qc.ca)
- - [Last year's website](crhsrobotics.com/2019)
+ - [Learn more about CRHS](www.crhs.rsb.qc.ca)
+ - [Last year's website](www.crhsrobotics.com/2019)
 
 In these wiki pages, I might explain a bit about the progress of the project, little tidbits from my brain and maybe just use it like a little journal.
