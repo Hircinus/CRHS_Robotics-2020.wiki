@@ -1,5 +1,19 @@
-# How do websites talk?
+# References
 ## HTML
-HTML is the main way websites communicate with the server (which provides the code for the website). HTML stands for "**H**yper**T**ext **M**arkup **L**anguage". This gives the website content (like text, images, etc.) and how to structure it (which element comes first or last).
+ - [W3 Schools HTML tutorials](https://www.w3schools.com/html/default.asp)
 ## CSS
-CSS stands for "**C**ascading **S**tyle **S**heet". This tells the website how to style the website's contents (like text color, text size, etc.).
+ - [W3 Schools CSS tutorials](https://www.w3schools.com/css/default.asp)
+ - [W3 Schools CSS Grid tutorials](https://www.w3schools.com/css/css_grid.asp)
+ - [W3 Schools CSS Responsive tutorials](https://www.w3schools.com/css/css_rwd_intro.asp)
+# Projects
+## Project 1
+For this first project, you will need to create a webpage with:
+
+ - Black background;
+ - A white header (centered);
+ - Bright green text under the header talking about something you like;
+ - Externally referenced CSS.
+
+[Contact me](mailto:j.alfahad@gmail.com) if you have any questions.
+
+When complete, submit it to me as a pull request [here](https://github.com/Hircinus/project-submissions/).
