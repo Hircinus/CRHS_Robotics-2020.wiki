@@ -17,3 +17,5 @@ Some unique features to the website include:
  - Automatic locale language detector and redirector;
  - And certainly more to come!
 
+## Content (not yet complete)
+This year's goal for content on the site consists of creating ESPN-themed articles (both in language and page design), to convey the necessary information for the CRC. The content will have to be in both English and French, as well as in a clear and concise manner.
