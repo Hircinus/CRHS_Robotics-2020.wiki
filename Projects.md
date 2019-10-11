@@ -1,0 +1,11 @@
+# Project 1
+For this first project, you will need to create a webpage with:
+
+ - Black background;
+ - A white header (centered);
+ - Bright green text under the header talking about something you like;
+ - Externally referenced CSS.
+
+[Contact me](mailto:j.alfahad@gmail.com) if you have any questions.
+
+When complete, submit it to me as a pull request [here](https://github.com/Hircinus/project-submissions/).
