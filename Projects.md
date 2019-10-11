@@ -8,4 +8,4 @@ For this first project, you will need to create a webpage with:
 
 [Contact me](mailto:j.alfahad@gmail.com) if you have any questions.
 
-When complete, submit it to me as a pull request [here](https://github.com/Hircinus/project-submissions/).
+When complete, [submit it](https://github.com/Hircinus/project-submissions/) to me as a pull request.
