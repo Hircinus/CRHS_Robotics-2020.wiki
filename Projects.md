@@ -24,5 +24,3 @@ The second project will be to create a webpage with:
 [Contact me](mailto:j.alfahad@gmail.com) if you have any questions.
 
 When complete, [submit it](https://github.com/Hircinus/project-submissions/) to me as a pull request.
-
-# Project 3
