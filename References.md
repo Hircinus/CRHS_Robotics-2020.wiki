@@ -1,4 +1,3 @@
-# References
 ## HTML
  - [W3 Schools HTML tutorials](https://www.w3schools.com/html/default.asp)
 ## CSS
