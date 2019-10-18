@@ -7,6 +7,11 @@ This year, the website makes use of:
  - PHP;
  - JS.
 
+## Frameworks
+
+ - W3 Schools;
+ - Bootstrap.
+
 ## Features
 Some unique features to the website include:
 
