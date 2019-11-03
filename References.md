@@ -1,3 +1,5 @@
+## Code stuff
+ - [CodePen](https://www.codepen.io)
 ## HTML
 ### Codecademy
  - [HTML course (7 hours)](https://www.codecademy.com/learn/learn-html)
