@@ -1,3 +1,10 @@
+## Software (recommended)
+ - [Atom (code editor)](https://atom.io/)
+ - [Notepad ++ (code editor; Windows only)](https://notepad-plus-plus.org/)
+ - [Dash (cheat sheets, code snippets, references)](https://kapeli.com/dash)
+ - [MAMP (local hosting for websites)](https://www.mamp.info/en/)
+ - [Gravit Designer (online vector graphics)](https://www.designer.io/en/)
+ - [Firefox Developer Edition (recommended browser)](https://www.mozilla.org/en-CA/firefox/developer/)
 ## Code stuff
  - [CodePen](https://www.codepen.io)
 ## HTML
