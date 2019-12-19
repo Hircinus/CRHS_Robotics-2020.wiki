@@ -7,6 +7,7 @@
  - [Firefox Developer Edition (recommended browser)](https://www.mozilla.org/en-CA/firefox/developer/)
 ## Code stuff
  - [CodePen](https://www.codepen.io)
+ - [JSFiddle](https://jsfiddle.net/)
 ## HTML
 ### Codecademy
  - [HTML course (7 hours)](https://www.codecademy.com/learn/learn-html)
