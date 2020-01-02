@@ -4,4 +4,4 @@ I recall quite vividly the anxiety I felt during my first year, where I struggle
 
 During the second year, still a team of one, I decided to push the boundaries by building upon the Bootstrap framework and adding my own tweaks. My web mentor, busier with college, ended up leaving me on my own mostly for this project, however I was set enough that I could continue it alone with minimal support. And by some miracle, that was the year I won 1st place in web design. I was through the roof, I couldn't believe I was able to accomplish such a feat.
 
-Now, my third year in, I'm keeping my aim high for 1st place.
+Now, my third year in, I'm keeping my aim high for 1st place. So far, my main innovations have been on the back-end, adding new templates for repetitive content and parts as well as a categorization system.
